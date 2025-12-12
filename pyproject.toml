@@ -3,9 +3,9 @@ build-backend = "hatchling.build"
 requires = ["hatchling"]
 
 [project]
-name = "python-project-template"
+name = "jukebot"
 version = "0.1.0"
-description = "Python project template"
+description = "Exploring creating a virtual phono pre-amp, potentially a Discord bot that streams my turntable's output over voice channels."
 readme = "README.md"
 license = "BSD-3-clause"
 license-files = ["LICEN[CS]E*"]
@@ -22,6 +22,10 @@ python-dotenv = ">=1.2.1,<2"
 ipykernel = ">=7.1.0,<8"
 tqdm = ">=4.67.1,<5"
 regex = ">=2025.11.3,<2026"
+
+[tool.pixi.feature.project.dependencies]
+python-sounddevice = "*"
+discord.py = "*"
 
 [tool.pixi.feature.dev.dependencies]
 pre-commit = "*"
@@ -64,8 +68,8 @@ beautifulsoup4 = "*"
 html2text = "*"
 
 [tool.pixi.environments]
-windows = { features = ["dev","gpu","data","mlwin"], solve-group = "windows" }
-linux = { features = ["dev","gpu","data","ml"], solve-group = "linux" }
-default = { features = ["dev","data","web"], solve-group = "default" }
+windows = { features = ["dev","gpu","data","mlwin","project"], solve-group = "windows" }
+linux = { features = ["dev","gpu","data","ml","project"], solve-group = "linux" }
+default = { features = ["dev","data","web","project"], solve-group = "default" }
 
 [tool.pixi.tasks]
