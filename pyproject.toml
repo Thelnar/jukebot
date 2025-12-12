@@ -7,7 +7,7 @@ name = "jukebot"
 version = "0.1.0"
 description = "Exploring creating a virtual phono pre-amp, potentially a Discord bot that streams my turntable's output over voice channels."
 readme = "README.md"
-license = "BSD-3-clause"
+license = "BSD-3-Clause OR Apache-2.0 OR MIT"
 license-files = ["LICEN[CS]E*"]
 authors = [{name = "Jeff Solas", email = "jeffamsolas@gmail.com"}]
 maintainers = [{name = "Jeff Solas", email = "jeffamsolas@gmail.com"}]
